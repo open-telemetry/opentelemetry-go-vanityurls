@@ -2,7 +2,7 @@ version: 2.1
 jobs:
   deploy:
     docker:
-      - image: google/cloud-sdk@sha256:47e19809f65c1b5998c0d998d74b5d438511301003300a84fdcb275cc00fa3a1
+      - image: google/cloud-sdk@sha256:f2276a9305b41f79068662663acb222d9ab0bd8af081059dfccf3e6700b9b868
     steps:
       - checkout
       - run: |
